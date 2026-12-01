@@ -11,10 +11,9 @@ I'm Alexa, a Front-End | CMS Developer | UX/UI Designer <br/><br/>
 ### **About me** ###
 
 <!--Add description-->
-- 🏢 I'm currently working at Kinexa Digital & TrapperAid
 - 💻 Most used line of code `'git commit -m "Initial Commit"`
-- 🧡🤍 I am dreaming of building TrapperAid platform. 
-- 📫 How to reach me: aleksandravslomska@@gmail.com | alexakylernyc@gmail.com
+- 🧡🤍 Conservation & Pets
+- 📫 How to reach me: alexakylernyc@gmail.com
 - 🚀 Fun fact: I am coding with @kion.the.lion.king 🦁
 
 
